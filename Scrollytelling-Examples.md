@@ -1,0 +1,3 @@
+- [The Permutation Test](https://www.jwilber.me/permutationtest/) by Jared Wilbur
+  - Scrollama
+  - Statistics

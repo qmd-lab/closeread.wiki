@@ -1,8 +1,7 @@
 ## Scrollytelling Examples
 
 - [The Permutation Test](https://www.jwilber.me/permutationtest/) by Jared Wilbur
-  - Scrollama
-  - Statistics
+- [Compact Magazine](https://www.compactmag.com/article/a-world-nobody-wants/)
 
 ## Scrollama
 
